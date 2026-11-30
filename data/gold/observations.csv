@@ -10822,9 +10822,10 @@ gisborne_filled_jobs,region,05,Gisborne Region,2026-03-01,2026-03-31,month,calen
 gisborne_filled_jobs,region,05,Gisborne Region,2026-04-01,2026-04-30,month,calendar,22404.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_filled_jobs,region,05,Gisborne Region,2026-05-01,2026-05-31,month,calendar,22238.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_filled_jobs,region,05,Gisborne Region,2026-06-01,2026-06-30,month,calendar,22222.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
-gisborne_filled_jobs,region,05,Gisborne Region,2026-07-01,2026-07-31,month,calendar,22021.0,jobs,count,Total,Total,Total,,provisional,statsnz_monthly,2026-11-20,CC BY 4.0
-gisborne_filled_jobs,region,05,Gisborne Region,2026-08-01,2026-08-31,month,calendar,21822.0,jobs,count,Total,Total,Total,,provisional,statsnz_monthly,2026-11-20,CC BY 4.0
-gisborne_filled_jobs,region,05,Gisborne Region,2026-09-01,2026-09-30,month,calendar,21932.0,jobs,count,Total,Total,Total,,provisional,statsnz_monthly,2026-11-20,CC BY 4.0
+gisborne_filled_jobs,region,05,Gisborne Region,2026-07-01,2026-07-31,month,calendar,22018.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-30,CC BY 4.0
+gisborne_filled_jobs,region,05,Gisborne Region,2026-08-01,2026-08-31,month,calendar,21834.0,jobs,count,Total,Total,Total,,provisional,statsnz_monthly,2026-11-30,CC BY 4.0
+gisborne_filled_jobs,region,05,Gisborne Region,2026-09-01,2026-09-30,month,calendar,21940.0,jobs,count,Total,Total,Total,,provisional,statsnz_monthly,2026-11-30,CC BY 4.0
+gisborne_filled_jobs,region,05,Gisborne Region,2026-10-01,2026-10-31,month,calendar,22560.0,jobs,count,Total,Total,Total,,provisional,statsnz_monthly,2026-11-30,CC BY 4.0
 gisborne_new_dwellings_consented,ta,028,Gisborne District,1990-04-01,1990-04-30,month,calendar,6.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_new_dwellings_consented,ta,028,Gisborne District,1990-05-01,1990-05-31,month,calendar,6.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_new_dwellings_consented,ta,028,Gisborne District,1990-06-01,1990-06-30,month,calendar,9.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
