@@ -9519,7 +9519,7 @@ cas_dsi,region,05,Gisborne / Tairāwhiti,2022-01-01,2022-12-31,year,calendar,41.
 cas_dsi,region,05,Gisborne / Tairāwhiti,2023-01-01,2023-12-31,year,calendar,32.0,people,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_dsi,region,05,Gisborne / Tairāwhiti,2024-01-01,2024-12-31,year,calendar,31.0,people,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_dsi,region,05,Gisborne / Tairāwhiti,2025-01-01,2025-12-31,year,calendar,42.0,people,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
-cas_dsi,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,34.0,people,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-11-20,CC BY 4.0
+cas_dsi,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,35.0,people,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-12-01,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2006-01-01,2006-12-31,year,calendar,25.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2007-01-01,2007-12-31,year,calendar,34.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2008-01-01,2008-12-31,year,calendar,32.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
@@ -9540,7 +9540,7 @@ cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2022-01-01,2022-12-31
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2023-01-01,2023-12-31,year,calendar,26.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2024-01-01,2024-12-31,year,calendar,29.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2025-01-01,2025-12-31,year,calendar,32.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
-cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,22.0,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-11-20,CC BY 4.0
+cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,23.0,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-12-01,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2006-01-01,2006-12-31,year,calendar,117.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2007-01-01,2007-12-31,year,calendar,114.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2008-01-01,2008-12-31,year,calendar,157.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
@@ -9561,7 +9561,7 @@ cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2022-01-01,2022-12-31,year,c
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2023-01-01,2023-12-31,year,calendar,135.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2024-01-01,2024-12-31,year,calendar,116.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2025-01-01,2025-12-31,year,calendar,118.0,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
-cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,89.0,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-11-24,CC BY 4.0
+cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,92.0,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-12-01,CC BY 4.0
 mvr_light_fleet,ta,028,Gisborne District,2026-10-01,2026-10-31,month,calendar,38344.0,vehicles,count,Total,Total,Total,,,nzta_mvr,2026-11-22,CC BY 4.0
 mvr_light_fleet_age,ta,028,Gisborne District,2026-10-01,2026-10-31,month,calendar,14.0,years,mean,Total,Total,Total,,,nzta_mvr,2026-11-22,CC BY 4.0
 mvr_light_hybrid_share,ta,028,Gisborne District,2026-10-01,2026-10-31,month,calendar,5.93,percent,share,Total,Total,Total,,,nzta_mvr,2026-11-22,CC BY 4.0

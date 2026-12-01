@@ -40,7 +40,7 @@ cas_dsi,region,05,Gisborne / Tairāwhiti,2022-01-01,2022-12-31,year,calendar,41,
 cas_dsi,region,05,Gisborne / Tairāwhiti,2023-01-01,2023-12-31,year,calendar,32,people,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_dsi,region,05,Gisborne / Tairāwhiti,2024-01-01,2024-12-31,year,calendar,31,people,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_dsi,region,05,Gisborne / Tairāwhiti,2025-01-01,2025-12-31,year,calendar,42,people,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
-cas_dsi,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,34,people,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-11-20,CC BY 4.0
+cas_dsi,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,35,people,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-12-01,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2006-01-01,2006-12-31,year,calendar,25,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2007-01-01,2007-12-31,year,calendar,34,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2008-01-01,2008-12-31,year,calendar,32,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
@@ -61,7 +61,7 @@ cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2022-01-01,2022-12-31
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2023-01-01,2023-12-31,year,calendar,26,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2024-01-01,2024-12-31,year,calendar,29,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2025-01-01,2025-12-31,year,calendar,32,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
-cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,22,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-11-20,CC BY 4.0
+cas_fatal_serious_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,23,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-12-01,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2006-01-01,2006-12-31,year,calendar,117,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2007-01-01,2007-12-31,year,calendar,114,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2008-01-01,2008-12-31,year,calendar,157,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
@@ -82,4 +82,4 @@ cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2022-01-01,2022-12-31,year,c
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2023-01-01,2023-12-31,year,calendar,135,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2024-01-01,2024-12-31,year,calendar,116,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
 cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2025-01-01,2025-12-31,year,calendar,118,crashes,count,Total,Total,Total,,,nzta_cas,2026-11-20,CC BY 4.0
-cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,89,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-11-24,CC BY 4.0
+cas_injury_crashes,region,05,Gisborne / Tairāwhiti,2026-01-01,2026-12-31,year,calendar,92,crashes,count,Total,Total,Total,,partial year; CAS is live and late reports are added,nzta_cas,2026-12-01,CC BY 4.0
