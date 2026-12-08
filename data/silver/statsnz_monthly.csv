@@ -437,6 +437,7 @@ gisborne_building_consent_value,ta,028,Gisborne District,2026-06-01,2026-06-30,m
 gisborne_building_consent_value,ta,028,Gisborne District,2026-07-01,2026-07-31,month,calendar,12784031.0,NZD,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_building_consent_value,ta,028,Gisborne District,2026-08-01,2026-08-31,month,calendar,8067010.0,NZD,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_building_consent_value,ta,028,Gisborne District,2026-09-01,2026-09-30,month,calendar,7300490.0,NZD,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
+gisborne_building_consent_value,ta,028,Gisborne District,2026-10-01,2026-10-31,month,calendar,9763197.0,NZD,count,Total,Total,Total,,,statsnz_monthly,2026-12-08,CC BY 4.0
 gisborne_filled_jobs,region,05,Gisborne Region,2019-05-01,2019-05-31,month,calendar,21238.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_filled_jobs,region,05,Gisborne Region,2019-06-01,2019-06-30,month,calendar,21152.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_filled_jobs,region,05,Gisborne Region,2019-07-01,2019-07-31,month,calendar,20978.0,jobs,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
@@ -965,3 +966,4 @@ gisborne_new_dwellings_consented,ta,028,Gisborne District,2026-06-01,2026-06-30,
 gisborne_new_dwellings_consented,ta,028,Gisborne District,2026-07-01,2026-07-31,month,calendar,16.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_new_dwellings_consented,ta,028,Gisborne District,2026-08-01,2026-08-31,month,calendar,6.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
 gisborne_new_dwellings_consented,ta,028,Gisborne District,2026-09-01,2026-09-30,month,calendar,4.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-11-20,CC BY 4.0
+gisborne_new_dwellings_consented,ta,028,Gisborne District,2026-10-01,2026-10-31,month,calendar,5.0,dwellings,count,Total,Total,Total,,,statsnz_monthly,2026-12-08,CC BY 4.0
