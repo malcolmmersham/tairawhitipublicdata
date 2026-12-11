@@ -5,8 +5,8 @@
   "rows": 116,
   "latest_period": "2026-06-30",
   "message": "ok",
-  "checked": "2026-12-10T07:38:09+00:00",
-  "last_success": "2026-12-10T07:38:09+00:00",
+  "checked": "2026-12-11T09:14:37+00:00",
+  "last_success": "2026-12-11T09:14:37+00:00",
   "schema_hash": "d3768badb5"
  },
  "msd_benefits": {
@@ -15,8 +15,8 @@
   "rows": 424,
   "latest_period": "2026-09-30",
   "message": "ok",
-  "checked": "2026-12-10T07:38:19+00:00",
-  "last_success": "2026-12-10T07:38:19+00:00",
+  "checked": "2026-12-11T09:14:57+00:00",
+  "last_success": "2026-12-11T09:14:57+00:00",
   "schema_hash": "3787ebb67c"
  },
  "hud_housing": {
@@ -25,8 +25,8 @@
   "rows": 860,
   "latest_period": "2026-10-31",
   "message": "ok",
-  "checked": "2026-12-10T07:38:26+00:00",
-  "last_success": "2026-12-10T07:38:26+00:00",
+  "checked": "2026-12-11T09:15:03+00:00",
+  "last_success": "2026-12-11T09:15:03+00:00",
   "schema_hash": "4f425f2bc0"
  },
  "healthnz_immunisation": {
@@ -35,8 +35,8 @@
   "rows": 1220,
   "latest_period": "2026-06-30",
   "message": "ok",
-  "checked": "2026-12-10T07:39:13+00:00",
-  "last_success": "2026-12-10T07:39:13+00:00",
+  "checked": "2026-12-11T09:16:06+00:00",
+  "last_success": "2026-12-11T09:16:06+00:00",
   "schema_hash": "a55f03f190"
  },
  "nzta_cas": {
@@ -45,8 +45,8 @@
   "rows": 84,
   "latest_period": "2026-12-31",
   "message": "ok",
-  "checked": "2026-12-10T07:39:13+00:00",
-  "last_success": "2026-12-10T07:39:13+00:00",
+  "checked": "2026-12-11T09:16:06+00:00",
+  "last_success": "2026-12-11T09:16:06+00:00",
   "schema_hash": "414f1d33dc"
  },
  "mbie_bonds": {
@@ -55,8 +55,8 @@
   "rows": 1620,
   "latest_period": "2026-10-31",
   "message": "ok",
-  "checked": "2026-12-10T07:39:20+00:00",
-  "last_success": "2026-12-10T07:39:20+00:00",
+  "checked": "2026-12-11T09:16:11+00:00",
+  "last_success": "2026-12-11T09:16:11+00:00",
   "schema_hash": "5333e7f5e7"
  },
  "statsnz_emissions": {
@@ -65,8 +65,8 @@
   "rows": 19,
   "latest_period": "2025-12-31",
   "message": "ok",
-  "checked": "2026-12-10T07:39:22+00:00",
-  "last_success": "2026-12-10T07:39:22+00:00",
+  "checked": "2026-12-11T09:16:13+00:00",
+  "last_success": "2026-12-11T09:16:13+00:00",
   "schema_hash": "2c54a02a42"
  },
  "moe_attendance": {
@@ -75,8 +75,8 @@
   "rows": 31,
   "latest_period": "2026-09-30",
   "message": "ok – published from reviewed publisher files",
-  "checked": "2026-12-10T07:39:22+00:00",
-  "last_success": "2026-12-10T07:39:22+00:00",
+  "checked": "2026-12-11T09:16:13+00:00",
+  "last_success": "2026-12-11T09:16:13+00:00",
   "mode": "manual",
   "schema_hash": "24635db9f2"
  },
@@ -127,7 +127,7 @@
   "rows": 152,
   "latest_period": "2026-09-30",
   "message": "error: time data '1/06/2020' does not match format '%b-%y'",
-  "checked": "2026-12-10T07:39:27+00:00",
+  "checked": "2026-12-11T09:16:19+00:00",
   "last_success": "2026-11-20T09:31:50+00:00",
   "schema_hash": "10a16fe959"
  },
@@ -251,7 +251,7 @@
   "rows": 120,
   "latest_period": "2025-06-30",
   "message": "blocked: 401 from https://api.data.stats.govt.nz/rest/data/STATSNZ,AGR_AGR_003,1.0/6731+7077.5.: { \"statusCode\": 401, \"message\": \"Access denied due to missing subscription key. Make sure to include subscription key when making requests to an API.\" }",
-  "checked": "2026-12-10T07:39:57+00:00",
+  "checked": "2026-12-11T09:16:50+00:00",
   "last_success": "2026-11-22T01:10:38+00:00",
   "schema_hash": "338fab5ec5"
  },
@@ -261,7 +261,7 @@
   "rows": 314,
   "latest_period": "2025-06-30",
   "message": "blocked: 401 from https://api.data.stats.govt.nz/rest/data/STATSNZ,LEED_Q1W_005,1.0/.R1E.FILLED_JOBS+MEDIAN_EARN+WORKER_TURNOVER_RATE: { \"statusCode\": 401, \"message\": \"Access denied due to missing subscription key. Make sure to include subscription key when making requests to an API.\" }",
-  "checked": "2026-12-10T07:40:28+00:00",
+  "checked": "2026-12-11T09:17:21+00:00",
   "last_success": "2026-11-22T01:10:38+00:00",
   "schema_hash": "b6833a02c0"
  },
